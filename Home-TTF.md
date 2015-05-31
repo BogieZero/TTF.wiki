@@ -1,3 +1,3 @@
 Welcome to the TTF wiki!
 
-Item. typo (Magra for titling; Alice for base reading font)
+Item. typo (Google fonts: Magra for titling; Alice for base reading font)
